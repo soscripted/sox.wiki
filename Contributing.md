@@ -13,3 +13,19 @@ Some rules...
 - A short description of the function (the same you add to `sox.user.js`) should be added on the first line of the function, in the form of: `// Description: [description here]`
 - All functions should run within their defined areas, eg. not running unless they need to
 - CSS rule definitions should be prepended with the name of the function for which they are defined. eg `.functionName-element`
+
+###Helper Functions
+
+SOX has a few helper functions added to it to make it easy to determine common things. You can see these at https://github.com/soscripted/sox/blob/master/sox.helpers.js.
+
+Note: `*` means the function returns `false` if the user is not logged in.
+
+- `getUsername()`*: returns the logged in user's display name
+- `getReputation()`*: returns the logged in user's reputation
+- `getSiteName(type)`: if `type` is `api`, it will return the api sitename (eg. `meta` or `stackoverflow`), else it will return the normal site name (eg. `Meta Stack Exchange` or `Stack Overflow`)
+- `getSiteType()`: returns `beta` or `graduated`, depending on the site's status
+- `getQuestionId()`: returns the question ID
+- `isLoggedIn()`: returns `true` if the user is logged in, else it returns `false`
+- `isOnUserProfile()`: returns `true` if the user is on the profile page, else it returns `false`
+- `isOnChat()`: returns `true` if the user is on a chat page, else it returns `false`
+- `hasPriv(priv)`*: please see the [source](https://github.com/soscripted/sox/blob/master/sox.helpers.js#L43) to see what the `priv` parameter may be. This function returns `true` if the logged in user has the reputation points required to have a certain `priv`, else it returns `false`.

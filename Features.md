@@ -36,7 +36,7 @@
 - [Add KBD and Bullet options in editor toolbar](http://meta.stackexchange.com/questions/102841/key-equivalent-for-kbd-kbd) - <kbd>alt </kbd>+ <kbd>k</kbd> / <kbd>alt </kbd>+ <kbd>l</kbd>
 - [Add pre-defined edit reason checkboxes on edit pages](http://meta.stackexchange.com/questions/190461/improve-the-editing-flow-with-predefined-options-for-edit-summary)
 - [Add a tooltip to posts showing the latest revision's comment on 'edited [date] at [time]'](http://meta.stackexchange.com/questions/2315/show-reason-for-edit-without-clicking-through-to-diff)
-- [Add a button the the editor toolbar to start side-by-side editing](http://meta.stackexchange.com/questions/253112/the-discourse-layout-for-side-by-side-markdown-preview)
+- [Add a button to the editor toolbar to start side-by-side editing](http://meta.stackexchange.com/questions/253112/the-discourse-layout-for-side-by-side-markdown-preview)
 - [Button to add author's name to hyperlinks](http://meta.stackexchange.com/questions/251722/is-there-a-way-to-automatically-mention-the-author-of-an-answer) 
 - [Show title edit diffs separately](http://meta.stackexchange.com/questions/135710/please-show-changed-titles-separately-in-edit-diffs)
 

@@ -14,6 +14,8 @@ Some rules...
 - All functions should run within their defined areas, eg. not running unless they need to
 - CSS rule definitions should be prepended with the name of the function for which they are defined. eg `.functionName-element`
 
+We have a chat room at Stack Apps, where you can request access to and ask for help/questions/tell us about something. Access it at http://chat.stackexchange.com/rooms/35418/ :)
+
 ###Helper Functions
 
 SOX has a few helper functions added to it to make it easy to determine common things. You can see these at https://github.com/soscripted/sox/blob/master/sox.helpers.js.

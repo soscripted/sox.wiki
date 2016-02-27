@@ -25,6 +25,8 @@ Note: `*` means the function returns `false` if the user is not logged in.
 - `SOHelper.getUsername()`*: returns the logged in user's display name
 - `SOHelper.getReputation()`*: returns the logged in user's reputation
 - `SOHelper.getSiteName(type)`: if `type` is `api`, it will return the api sitename (eg. `meta` or `stackoverflow`), else it will return the normal site name (eg. `Meta Stack Exchange` or `Stack Overflow`)
+- `SOHelper.getSiteIcon`: returns the icon class name for the current site eg. `favicon-stackoverflow`
+- `SOHelper.getMetaSiteIcon`: returns the icon class name for the current site's meta eg. `favicon-stackoverflowmeta`
 - `SOHelper.isBeta()`: returns `true` if the site is in beta
 - `SOHelper.getQuestionId()`: returns the question ID
 - `SOHelper.isLoggedIn()`: returns `true` if the user is logged in, else it returns `false`

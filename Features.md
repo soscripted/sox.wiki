@@ -39,6 +39,7 @@
 - [Add a button to the editor toolbar to start side-by-side editing](http://meta.stackexchange.com/questions/253112/the-discourse-layout-for-side-by-side-markdown-preview)
 - [Button to add author's name to hyperlinks](http://meta.stackexchange.com/questions/251722/is-there-a-way-to-automatically-mention-the-author-of-an-answer) 
 - [Show title edit diffs separately](http://meta.stackexchange.com/questions/135710/please-show-changed-titles-separately-in-edit-diffs)
+- Enhanced Editor: Add features to standard markdown editor such as Find & Replace, autocorrect, code insertion with Ace editor, and more
 
 ##Comments
 

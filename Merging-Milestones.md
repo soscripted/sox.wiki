@@ -1,6 +1,6 @@
 The following items must be completed before a milestone is merged into the master branch.
 
-Create a new issue with a header including the milestone version number, then include the following standardized checklist.
+Create a new issue with a title & header including the milestone version number, then include the following standardized checklist.
 
 - [ ] Update resource URLs to use RawGit CDN
 - [ ] Tested on Chrome

@@ -17,6 +17,8 @@ Markdown:
 - [ ] No errors in console
 </pre>
 
-Any 'todos' specific to the milestone should be appended to the issue **as it is being developed** so you do not forget.
+Any ***todos*** specific to the milestone should be appended to the issue **as it is being developed** so you do not forget and the overall progress can be tracked.
 
-When the milestone has been successfully merged the issue can be closed.
+![merge-track](https://cloud.githubusercontent.com/assets/12533449/13900384/f2137ad4-edc1-11e5-9177-1afee4196f20.png)
+
+When the milestone has been successfully merged the issue can then be closed.

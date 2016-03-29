@@ -1,12 +1,14 @@
-###Welcome to the SOX Contributing Wiki!
+###Contributing to SOX
 
-It's really easy to contribute to SOX -- just follow some simple steps:
+Thank you for considering to contribute to SOX! :)
 
-1. Write a function that implements the new feature you're adding. Give it a simple, unique name in CamelCase
+Please follow these steps when adding a new feature:
+
+1. Write a function that implements the new feature you're adding. Give it a simple, unique name in `CamelCase`
 2. Add it to the bottom of [`sox.features.js`](https://github.com/soscripted/sox/blob/master/sox.features.js)
-3. If you have any extra CSS that you need, add it at the bottom of [`sox.css`](https://github.com/soscripted/sox/blob/master/sox.css)
-4. Add the function ID to [`sox.user.js`](https://github.com/soscripted/sox/blob/master/sox.user.js), in the correct category at the bottom of the file. Make sure you add a description.
-5. Submit a pull request. The changes will be checked and should be pushed in the next dev or main version.
+3. Add it to the appropiate category in the JSON file [`sox.features.info.json`](https://github.com/soscripted/sox/blob/master/sox.features.info.json). Each feature must have a `desc` -- a short description that will be displayed in the control panel. Make sure you give it the same name as your CamelCase function name. You can also add `enableOnSites` or `disableOnSites` to make the feature run on selected sites. A comma-separated string with API site names is required.
+4. If you have any extra CSS that you need for your feature, add it at the bottom of [`sox.css`](https://github.com/soscripted/sox/blob/master/sox.css)
+5. Submit a pull request to the **dev** branch. The changes will be checked and should be pushed if all is well :-)
 
 Some rules...
 

@@ -1,46 +1,83 @@
-###Contributing to SOX
+Thank you for considering to contribute to SOX!
 
-Thank you for considering to contribute to SOX! :)
+Please follow the following steps when adding a **new feature**:
 
-Please follow these steps when adding a new feature:
+- Write a function that implements the feature
+- Add it to the `features` object in [`sox.features.js`](https://github.com/soscripted/sox/blob/dev/sox.features.js). It's name should be in camelCase
+- Add the feature to [`sox.features.info.json`](https://github.com/soscripted/sox/blob/dev/sox.features.info.json). Please put it under the most fitting category (eg. under `Appearance`). The following fields should be used:
+ - `name`: **required**, the camelCase ID of the function you added to sox.features.js
+ - `desc`: **required**, a short description of the feature you're adding, which will be displayed in the control panel
+ - `meta`: a URL linking to a meta post if that is where you got the idea from/were trying to fix
+ - `match`: a string of comma-separated [match patterns](https://developer.chrome.com/extensions/match_patterns) for URLs where the feature should run on
+ - `exclude`: a string of comma-separated [match patterns](https://developer.chrome.com/extensions/match_patterns) for URLs where the feature should run on
+- Any CSS should be added to [`sox.css`](https://github.com/soscripted/sox/blob/dev/sox.css), with a comment before it indicating which feature it is for. CSS rules should be prepended with the function ID (the camelCase name).
 
-1. Write a function that implements the new feature you're adding. Give it a simple, unique name in `CamelCase`
-2. Add it to the bottom of [`sox.features.js`](https://github.com/soscripted/sox/blob/master/sox.features.js)
-3. Add it to the appropiate category in the JSON file [`sox.features.info.json`](https://github.com/soscripted/sox/blob/master/sox.features.info.json). Each feature must have a `desc` -- a short description that will be displayed in the control panel. Make sure you give it the same name as your CamelCase function name. You can also add `enableOnSites` or `disableOnSites` to make the feature run on selected sites. A comma-separated string with API site names is required.
-4. If you have any extra CSS that you need for your feature, add it at the bottom of [`sox.css`](https://github.com/soscripted/sox/blob/master/sox.css)
-5. Submit a pull request to the **dev** branch. The changes will be checked and should be pushed if all is well :-)
+---
 
-Some rules...
+##Helper functions
 
-- A short description of the function (the same you add to `sox.user.js`) should be added on the first line of the function, in the form of: `// Description: [description here]`
-- All functions should run within their defined areas, eg. not running unless they need to
-- CSS rule definitions should be prepended with the name of the function for which they are defined. eg `.functionName-element`
+SOX has various helper functions and getters you can use to get information:
 
-We have a chat room at Stack Apps, where you can request access to and ask for help/questions/tell us about something. Access it at http://chat.stackexchange.com/rooms/35418/ :)
+- `sox.helpers.notify(message)`: log to the console, prepended with `SOX: ` 
 
-###Helper Functions
+- `sox.site.id`: get the current site ID
+- `sox.site.name`: get the current site's name
+- `sox.site.type`: get the current site's type (beta/main/meta/chat)
+- `sox.site.url`: get the current page's hostname
+- `sox.site.href`: get the current page's URL
+- `sox.site.apiParameter(siteName)`: get the site parameter for a given `siteName` (retrieved with `sox.site.name`)
 
-SOX has a few helper functions added to it to make it easy to determine common things. You can see these at https://github.com/soscripted/sox/blob/master/sox.helpers.js.
+- `sox.location.on(location)`: returns `true` if the current page's URL matches a given `location` string (internally uses `indexOf`)
+- `sox.location.onUserProfile`: returns `true` if the user is currently on a user profile
+- `sox.location.onQuestion`: returns `true` if the user is currently on a question page
+- `sox.location.match(matchPattern)`: returns true if the current page matches a given [`matchPattern'](https://developer.chrome.com/extensions/match_patterns)
 
-Note: `*` means the function returns `false` if the user is not logged in.
+- `sox.user.id`: returns the current user's ID
+- `sox.user.rep`: returns the current' user's reputation level
+- `sox.user.name`: returns the current user's username
+- `sox.user.loggedIn`: returns `true` if the user is logged in
+- `sox.user.hasPrivilege(privilege)`: returns `true` if the current user has enough reputation to have a certain `privilege` (this is a string, and is the privilege name you see on the main privileges page)
 
-- `SOHelper.getUserId()`*: returns the logged in user's ID on the current site
-- `SOHelper.getUsername()`*: returns the logged in user's display name
-- `SOHelper.getReputation()`*: returns the logged in user's reputation
-- `SOHelper.getSiteURL(type)`: if `type` is `full`, the URL with the `http://` is returned, else it is simply the hostname (eg. `stackoverflow.com`)
-- `SOHelper.getSiteName()`: returns the site name (eg. `Meta Stack Exchange` or `Stack Overflow`)
-- `SOHelper.getAPISiteName()`: returns the API sitename (eg. `meta` or `stackoverflow`)
-- `SOHelper.getQuestionId()`: returns the current question's ID
-- `SOHelper.isLoggedIn()`*: returns `true` if the user is logged in
-- `SOHelper.getSiteIcon()`: returns the icon class name for the current site (eg. `favicon-stackoverflow`)
-- `SOHelper.getMetaSiteIcon()`: returns the icon class name for the current site's meta (eg. `favicon-stackoverflowmeta`)
-- `SOHelper.isOnUserProfile()`: returns `true` if the user is on the profile page, else it returns `false`
-- `SOHelper.getFromAPI(type, id, sitename, callback, sortby)`: a very basic way to get info from the API. Parameters:
-    - `type`: a method listed on https://api.stackexchange.com/docs
-    - `id`: the ID for the thing you want info on (eg. comment/answer/question id)
-    - `sitename`: the site's API name (get that from getAPISiteName())
-    - `callback`: the callback with data
-    - `sortby`: something to sort by
-- `SOHelper.isBeta()`: returns `true` if the site is in beta, else `false`
-- `SOHelper.getSiteType()`: returns `chat`, or `meta` depending on whether the user is on chat, or meta 
-- `SOHelper.hasPriv(priv)`*: please see the [source](https://github.com/soscripted/sox/blob/master/sox.helpers.js#L43) to see what the `priv` parameter may be. This function returns `true` if the logged in user has the reputation points required to have a certain `priv`, else it returns `false`.
+---
+
+##Testing locally
+
+To test locally, simply create a userscript which `//@require`'s the local version of your files. Here's a template that you can modify to work for your system:
+
+    // ==UserScript==
+    // @name         Local SOX
+    // @match        *://*.stackoverflow.com/*
+    // @match        *://*.stackexchange.com/*
+    // @match        *://*.superuser.com/*
+    // @match        *://*.serverfault.com/*
+    // @match        *://*.askubuntu.com/*
+    // @match        *://*.stackapps.com/*
+    // @match        *://*.mathoverflow.net/*
+    
+    // @require      https://code.jquery.com/jquery-2.1.4.min.js
+    // @require      https://ajax.googleapis.com/ajax/libs/jqueryui/1.8/jquery-ui.min.js
+    // @require      https://api.stackexchange.com/js/2.0/all.js
+    // @require      https://cdn.rawgit.com/timdown/rangyinputs/master/rangyinputs-jquery-src.js
+    // @require      https://cdn.rawgit.com/jeresig/jquery.hotkeys/master/jquery.hotkeys.js
+    
+    // @require      file:///C:/User/Github/sox/sox.common.js
+    // @require      file:///C:/User/Github/sox/sox.github.js
+    // @require      file:///C:/User/Github/sox/sox.dialog.js
+    // @require      file:///C:/User/Github/sox/sox.enhanced_editor.js
+    // @require      file:///C:/User/Github/sox/sox.features.js
+    // @require      file:///C:/User/Github/sox/sox.user.js
+    
+    // @resource     css file:///C:/User/Github/sox/sox.css
+    // @resource     dialog file:///C:/User/Github/sox/sox.dialog.html
+    // @resource     featuresJSON file:///C:/User/Github/sox/sox.features.info.json
+    // @resource     common file:///C:/User/Github/sox/sox.common.info.json
+    
+    // @grant        GM_setValue
+    // @grant        GM_getValue
+    // @grant        GM_deleteValue
+    // @grant        GM_getResourceText
+    // @grant        GM_addStyle
+    // @grant        GM_info
+    // ==/UserScript==
+
+Make sure Tampermonkey/Greasemonkey has been allowed access to local file URLs!

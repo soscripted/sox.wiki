@@ -30,7 +30,7 @@
 * [Move 'start bounty' to top](http://meta.stackexchange.com/questions/234095/can-we-move-start-a-bounty-to-a-more-intuitive-location)
 * [Prepend 'Chat - ' to chat tabs' titles](http://meta.stackexchange.com/questions/246289/change-the-browser-tab-title-on-chat-pages-to-chat-sitename-or-chat-room-name)
 * [Replace triangular bullets with normal ones](http://meta.stackexchange.com/questions/195779/can-we-get-rid-of-the-disclosure-triangles-that-dont-disclose-anything-on-the-e)
-* [Show meta, chat and blog buttons on hover of a site under the StackExchange button](http://meta.stackexchange.com/questions/256183/show-the-meta-chat-and-blog-in-the-top-bar-for-other-sites-on-hover)
+* [Show meta and chat buttons on hover of a site under the StackExchange button](http://meta.stackexchange.com/questions/256183/show-the-meta-chat-and-blog-in-the-top-bar-for-other-sites-on-hover)
 * [Show tags for the question an answer belongs to on search pages (for better context)](http://meta.stackexchange.com/questions/197874/include-tags-in-answers-entries-on-search-results)
 
 # Comments

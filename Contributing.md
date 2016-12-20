@@ -53,12 +53,17 @@ To test locally, simply create a userscript which `//@require`'s the local versi
     // @match        *://*.askubuntu.com/*
     // @match        *://*.stackapps.com/*
     // @match        *://*.mathoverflow.net/*
+    // @match        *://github.com/soscripted/*
+    // @match        *://soscripted.github.io/sox/*
+    // @exclude      *://data.stackexchange.com/*
+    // @exclude      *://api.stackexchange.com/*
     
     // @require      https://code.jquery.com/jquery-2.1.4.min.js
     // @require      https://ajax.googleapis.com/ajax/libs/jqueryui/1.8/jquery-ui.min.js
     // @require      https://api.stackexchange.com/js/2.0/all.js
     // @require      https://cdn.rawgit.com/timdown/rangyinputs/master/rangyinputs-jquery-src.js
     // @require      https://cdn.rawgit.com/jeresig/jquery.hotkeys/master/jquery.hotkeys.js
+    // @require      https://cdnjs.cloudflare.com/ajax/libs/jquery-timeago/1.5.3/jquery.timeago.min.js
     
     // @require      file:///C:/User/Github/sox/sox.common.js
     // @require      file:///C:/User/Github/sox/sox.github.js

@@ -2,7 +2,6 @@ The following items must be completed before a milestone is merged into the mast
 
 Create a [new issue](https://github.com/soscripted/sox/issues/new?labels=merge-checklist&title=v1.X.X&body=%23%23%23 v1.X.X%0A%0D-+%5B+%5D+Update+resource+URLs+to+use+RawGit+CDN%0A-+%5B+%5D+Tested+on+Chrome%0A-+%5B+%5D+Tested+on+Firefox%0A-+%5B+%5D+All+features+working%0A-+%5B+%5D+No+errors+in+console) with a title and header including the milestone version number, then include the following standardized checklist.
 
-- [ ] Update resource URLs to use RawGit CDN
 - [ ] Tested on Chrome
 - [ ] Tested on Firefox
 - [ ] All features working
@@ -10,7 +9,6 @@ Create a [new issue](https://github.com/soscripted/sox/issues/new?labels=merge-c
 
 Markdown:
 <pre id='markdown'>
-- [ ] Update resource URLs to use RawGit CDN
 - [ ] Tested on Chrome
 - [ ] Tested on Firefox
 - [ ] All features working

@@ -3,14 +3,14 @@ Thank you for considering to contribute to SOX!
 Please follow the following steps when adding a **new feature**:
 
 - Write a function that implements the feature
-- Add it to the `features` object in [`sox.features.js`](https://github.com/soscripted/sox/blob/dev/sox.features.js). It's name should be in camelCase
-- Add the feature to [`sox.features.info.json`](https://github.com/soscripted/sox/blob/dev/sox.features.info.json). Please put it under the most fitting category (eg. under `Appearance`). The following fields should be used:
- - `name`: **required**, the camelCase ID of the function you added to sox.features.js
- - `desc`: **required**, a short description of the feature you're adding, which will be displayed in the control panel
- - `meta`: a URL linking to a meta post if that is where you got the idea from/were trying to fix
+- Add it to the bottom of the `features` object in [`sox.features.js`](https://github.com/soscripted/sox/blob/dev/sox.features.js). It's name should be in camelCase
+- Add the feature to [`sox.features.info.json`](https://github.com/soscripted/sox/blob/dev/sox.features.info.json). Please put it under the most fitting category (eg. under `Appearance`). The following fields **must** be included:
+ - `name`: the camelCase ID of the function you added to sox.features.js
+ - `desc`: a short description of the feature you're adding, which will be displayed in the control panel
+ - `meta`: a URL linking to a meta post if that is where you got the idea from/were trying to fix, or `""`
  - `match`: a string of comma-separated [match patterns](https://developer.chrome.com/extensions/match_patterns) for URLs where the feature should run on
- - `exclude`: a string of comma-separated [match patterns](https://developer.chrome.com/extensions/match_patterns) for URLs where the feature should run on
-- Any CSS should be added to [`sox.css`](https://github.com/soscripted/sox/blob/dev/sox.css), with a comment before it indicating which feature it is for. CSS rules should be prepended with the function ID (the camelCase name).
+ - `exclude`: a string of comma-separated [match patterns](https://developer.chrome.com/extensions/match_patterns) for URLs where the feature should run on, or `""`
+- Any CSS should be added to [`sox.css`](https://github.com/soscripted/sox/blob/dev/sox.css), with a comment before it indicating which feature it is for. CSS rules should ideally be prepended with the function ID (the camelCase name).
 
 ---
 
@@ -24,9 +24,9 @@ SOX has various helper functions and getters you can use to get information:
 - `sox.error(message, [message2, message3, ...])`: does `console.error`, prepended with `SOX: `. 
 - `sox.loginfo(message, [message2, message3, ...])`: does `console.info`, prepended with `SOX: `.
 
-- `sox.settings.accessToken`: returns the user's access token; you **shouldn't** need to use this, becaues the `sox.helpers.getFromAPI()` function should allow you to use the API with the access token itself
+- `sox.settings.accessToken`: returns the user's access token; you **shouldn't** need to use this, becaues the `sox.helpers.getFromAPI()` function (below) should allow you to use the API with the access token itself
 
-- `sox.helpers.getFromAPI(type, id, sitename, callback, sortby, asyncYesNo)`: sends a AJAX GET request to the API with the type `type` with id(s) `id` on site `sitename`, passing the data back to `callback`. `sortby` and `asyncYesNo` are optional and can be left out.
+- `sox.helpers.getFromAPI(type, id, sitename, filter, callback, sortby)`: sends a AJAX GET request to the API with the type `type` with id `id` (comma seperated if more than one) on site `sitename`, passing the data back to `callback`. `sortby` is optional.
 - `sox.helpers.observe(elements, callback, toObserve)`: sets up a MutationObserver to call `callback` (passing the mutated elements) if any element in the jQuery `elements` object is mutated. `toObserve` is optional and can be used to specify which part of the page to watch for mutations in
 
 - `sox.site.id`: get the current site ID
@@ -68,11 +68,9 @@ To test locally, simply create a userscript which `//@require`'s the local versi
     // @exclude      *://data.stackexchange.com/*
     // @exclude      *://api.stackexchange.com/*
     
-    // @require      https://code.jquery.com/jquery-2.1.4.min.js
-    // @require      https://ajax.googleapis.com/ajax/libs/jqueryui/1.8/jquery-ui.min.js
+    // @require      https://code.jquery.com/jquery-3.3.1.min.js
+    // @require      https://code.jquery.com/ui/1.12.1/jquery-ui.min.js
     // @require      https://api.stackexchange.com/js/2.0/all.js
-    // @require      https://cdn.rawgit.com/timdown/rangyinputs/master/rangyinputs-jquery-src.js
-    // @require      https://cdn.rawgit.com/jeresig/jquery.hotkeys/master/jquery.hotkeys.js
     // @require      https://cdnjs.cloudflare.com/ajax/libs/jquery-timeago/1.5.3/jquery.timeago.min.js
     
     // @require      file:///C:/User/Github/sox/sox.common.js

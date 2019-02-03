@@ -89,7 +89,7 @@
 * Add custom magic links to comments and posts
 * Add how many reviews are available on Meta to the main site review page
 * [Always show the 'Link from the web' box when uploading an image](http://meta.stackoverflow.com/q/306888/3541881)
-* [Change 'share' link to format of [post-name](url)](http://meta.stackexchange.com/questions/126544/add-a-second-share-button-to-posts-with-comment-ready-links)
+* [Change 'share' link to format of \[post-name\](url)](http://meta.stackexchange.com/questions/126544/add-a-second-share-button-to-posts-with-comment-ready-links)
 * Display linked posts inline by clicking on an arrow
 * Hide on hold, closed, or duplicate questions or deleted answers
 * Open any links to the specified sites in a new tab by default

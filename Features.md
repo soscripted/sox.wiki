@@ -9,7 +9,6 @@
 * [Add a label on questions which are hot-network questions](http://meta.stackexchange.com/questions/245390/let-mods-and-10k-know-when-questions-go-hot)
 * [Add a link to the bottom of a post to reveal all spoilers in a post](http://meta.stackexchange.com/questions/249808/add-a-way-to-reveal-all-spoiler-blocks-in-a-post-at-once)
 * Add a link to the tag wiki page on the popup that appears when hovering over a tag
-* Add a link to the tag wiki page on the popup that appears when hovering over a tag
 * [Add a mod diamond to the topbar to alert you of new questions on the site's child-meta](http://meta.stackexchange.com/questions/256318/can-high-rep-users-be-allowed-to-see-meta-notifications)
 * [Add display name before gravatar in topbar](http://meta.stackexchange.com/questions/209992/my-username-instead-of-my-gravatar-in-the-top-bar)
 * [Add highlighted tags to closed/on hold/duplicate/migrated questions on question lists](http://meta.stackexchange.com/questions/257021/proposal-to-make-duplicate-closed-and-migrated-in-the-title-more-obvious)

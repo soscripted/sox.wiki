@@ -1,4 +1,4 @@
-Welcome to the SOX wiki (v2.4.0)!
+Welcome to the SOX wiki (v2.5.0)!
 
 See:
 

@@ -21,7 +21,8 @@
   * If the question you are currently viewing is HOT, a flame icon is added next to the title
 * Convert timestamps to your local time
   * Displays timestamps based on your time zone. You can also display time in 12-hour format by checking the option.
-* [Add the SO logo after employee names to make them stand out](http://meta.stackexchange.com/questions/246678/should-se-staff-have-a-special-character-in-their-user-name)* [Show meta and chat buttons on hover of a site under the site switcher button](http://meta.stackexchange.com/questions/256183/show-the-meta-chat-and-blog-in-the-top-bar-for-other-sites-on-hover)
+* [Add the SO logo after employee names to make them stand out](http://meta.stackexchange.com/questions/246678/should-se-staff-have-a-special-character-in-their-user-name)
+* [Show meta and chat buttons on hover of a site under the site switcher button](http://meta.stackexchange.com/questions/256183/show-the-meta-chat-and-blog-in-the-top-bar-for-other-sites-on-hover)
 * [Align badges by their class on user profile pages](http://meta.stackexchange.com/q/254607/260841)
 * Add Scroll To Top button
   * This feature adds an up arrow at the bottom-right of your screen, that will jump to the top of the page when clicked

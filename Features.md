@@ -1,4 +1,4 @@
-# SOX Features
+# SOX Features (v2.6.0)
 
  Below is a list of all the features that SOX comes with! Remember -- they are all **optional**! You can decide which ones you prefer to enable :)
 
@@ -8,7 +8,8 @@
 
 * Add the author's name to notifications in the inbox
   * If you receive a comment/answer/suggested edit notification, this feature will add the name of the author of the comment/answer/edit to the notification
-* Hide the 'How to ask/format/tag' yellow boxes that appear when asking a question whilst zoomed in
+* Open imgur images as larger modals on click
+  * When clicking on an image that is hosted on Stack Exchange's imgur account, a modal will open showing a larger version of the image. If you still want to open the image in a new tab, there is a 'source' link in the modal.
 * [Show tags for the question an answer belongs to on search pages (for better context)](http://meta.stackexchange.com/questions/197874/include-tags-in-answers-entries-on-search-results)
   * By default, any search results that are answers do not show its question's tags. This feature adds the question's tags underneath the result.
 * [Color answerer's comments](http://meta.stackexchange.com/questions/19574/highlight-comments-from-answer-author-in-addition-to-question-author)
@@ -35,6 +36,7 @@
 * Add timeline and revision links to the bottom of each post for quick access to them
 * Add a link to the tag wiki page on the popup that appears when hovering over a tag
 * Hide the 'welcome back...don't forget to vote' message when visiting a site after a while
+* Hide the 'How to ask/format/tag' yellow boxes that appear when asking a question whilst zoomed in
 * [Add a mod diamond to the topbar to alert you of new questions on the site's child-meta](http://meta.stackexchange.com/questions/256318/can-high-rep-users-be-allowed-to-see-meta-notifications)
 # Comments
 
@@ -51,7 +53,8 @@
 * [Only show the comment actions (flag/upvote) when hovering over a comment](https://meta.stackexchange.com/q/312794)
 # Editing
 
-* [Add a button to the editor toolbar to start side-by-side editing](http://meta.stackexchange.com/questions/253112/the-discourse-layout-for-side-by-side-markdown-preview)  * An 'SBS' button is added to the right of the markdown editor toolbar. Clicking it will make the markdown and the preview appear side-by-side
+* [Add a button to the editor toolbar to start side-by-side editing](http://meta.stackexchange.com/questions/253112/the-discourse-layout-for-side-by-side-markdown-preview)
+  * An 'SBS' button is added to the right of the markdown editor toolbar. Clicking it will make the markdown and the preview appear side-by-side
 * [Pre-defined edit comment options (checkboxes)](http://meta.stackexchange.com/questions/190461/improve-the-editing-flow-with-predefined-options-for-edit-summary)
   * Adds checkboxes to add canned messages for edit revisions when editing. You can make *your own* canned responses by clicking the 'Edit Reasons' button that is added to the Help dropdown menu in the topbar
 * [Add a tooltip to posts showing the last revision's comment](http://meta.stackexchange.com/questions/2315/show-reason-for-edit-without-clicking-through-to-diff)
@@ -76,6 +79,8 @@
 * Hide the 'Love this site?' module
 * [Add an arrow to linked posts in the sidebar to show whether they are linked to or linked from](http://meta.stackexchange.com/q/276235/260841)
 * Filter the hot network questions by their attributes
+* Show HNQ tags on hover in the sidebar
+  * When hovering over a question title in the Hot Network Questions sidebar, the question's tags from the originating site will be shown
 # Chat
 
 * [Add buttons to user profiles to change user write access directly from a chat room](http://meta.stackexchange.com/q/203480/260841)
@@ -92,8 +97,7 @@
 * Display linked posts inline by clicking on an arrow
   * Adds a button next to links to posts on the same site that expand to show the post inline
 * Add custom magic links to comments and posts
-  * Allows you to create your own magic links ('\[text\]' auto-converts to a link of your choice). Links can use the placeholders $BASEURL, $METABASEURL, $QUESTIONID, and
-$ANSWERID which are auto-replaced with the respective data. You can set the reasons by clicking the 'Magic Links' button added to the 'Help' dropdown at the top-right of the page. See https://stackapps.com/q/6650 for more details.
+  * Allows you to create your own magic links ('\[text\]' auto-converts to a link of your choice). Links can use the placeholders $BASEURL, $METABASEURL, $QUESTIONID, and $ANSWERID which are auto-replaced with the respective data. You can set the reasons by clicking the 'Magic Links' button added to the 'Help' dropdown at the top-right of the page. See https://stackapps.com/q/6650 for more details.
 * Show when the post's author was last seen and whether they are registered
 * [Remove your user ID from the 'share' link](https://meta.stackexchange.com/questions/74274/privacy-leak-in-permalink)
   * When you click 'share' under a post, this displays a referral link, which incorporates your user ID. This option strips your user ID from the displayed link, preventing inadvertent privacy leaks when disseminating the link via copy-paste. The social-media sharing buttons are unaffected, since the lack of privacy is obvious.
